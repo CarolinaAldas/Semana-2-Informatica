@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="caldasS2.VIews.vRegistro"
+             Title=""
+             BackgroundColor="#F7F8FC">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="0" Padding="0">
+
+            <!-- HEADER -->
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="6"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <BoxView Grid.Column="0"
+                         BackgroundColor="#00A651"
+                         VerticalOptions="Fill"/>
+
+                <VerticalStackLayout Grid.Column="1"
+                                     BackgroundColor="#1B2A4A"
+                                     Padding="28,32,28,28"
+                                     Spacing="4">
+                    <Label Text="VENTANA DE REGISTRO"
+                           FontSize="22"
+                           FontAttributes="Bold"
+                           TextColor="White"
+                           CharacterSpacing="1.2"/>
+                    <BoxView HeightRequest="2"
+                             WidthRequest="48"
+                             BackgroundColor="#00A651"
+                             HorizontalOptions="Start"
+                             Margin="0,10,0,0"/>
+                </VerticalStackLayout>
+            </Grid>
+
+            <!-- FORMULARIO -->
+            <VerticalStackLayout Padding="20,24,20,0" Spacing="0">
+
+                <HorizontalStackLayout Spacing="10" Margin="0,0,0,16">
+                    <BoxView WidthRequest="3" HeightRequest="14"
+                             BackgroundColor="#1B2A4A"
+                             VerticalOptions="Center"/>
+                    <Label Text="INFORMACIÓN PERSONAL"
+                           FontSize="10.5"
+                           FontAttributes="Bold"
+                           TextColor="#1B2A4A"
+                           CharacterSpacing="1.8"
+                           VerticalOptions="Center"/>
+                </HorizontalStackLayout>
+
+                <!-- NOMBRE -->
+                <VerticalStackLayout Spacing="6" Margin="0,0,0,16">
+                    <Label Text="Nombre"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="#374151"/>
+                    <Frame Padding="0" CornerRadius="8" HasShadow="False"
+                           BorderColor="#D1D9E6" BackgroundColor="White">
+                        <Entry x:Name="txtNombre"
+                               Placeholder="Ingrese su nombre"
+                               PlaceholderColor="#B0BBC9"
+                               TextColor="#1B2A4A"
+                               FontSize="15"
+                               BackgroundColor="Transparent"
+                               Margin="14,0"
+                               HeightRequest="50"
+                               Keyboard="Text"/>
+                    </Frame>
+                </VerticalStackLayout>
+
+                <!-- CARRERA -->
+                <VerticalStackLayout Spacing="6" Margin="0,0,0,16">
+                    <Label Text="Carrera"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="#374151"/>
+                    <Frame Padding="0" CornerRadius="8" HasShadow="False"
+                           BorderColor="#D1D9E6" BackgroundColor="White">
+                        <Picker x:Name="pkCarrera"
+                                Title="Seleccione una carrera"
+                                FontSize="15"
+                                TextColor="#1B2A4A"
+                                TitleColor="#B0BBC9"
+                                BackgroundColor="Transparent"
+                                Margin="14,0">
+                            <Picker.Items>
+                                <x:String>Sistemas</x:String>
+                                <x:String>Informática</x:String>
+                                <x:String>Electrónica</x:String>
+                                <x:String>Contabilidad</x:String>
+                            </Picker.Items>
+                        </Picker>
+                    </Frame>
+
+                    
+                    <!--CALENDARIO-->
+
+                    <Label Text="Fecha de nacimiento"
+                       FontSize="12"
+                       FontAttributes="Bold"
+                       TextColor="#374151"/>
+                    <Frame Padding="0" CornerRadius="8" HasShadow="False"
+                       BorderColor="#D1D9E6" BackgroundColor="White">
+                        <DatePicker x:Name="dpNacimiento"
+                        Format="dd/MM/yyyy"
+                        TextColor="#1B2A4A"
+                        BackgroundColor="Transparent"
+                        Margin="14,0"
+                        HeightRequest="50"/>
+                    </Frame>
+
+
+
+
+                    <!-- BOTÓN IMPRIMIR -->
+                    <Grid Margin="0,20,0,0" HeightRequest="52">
+                    <BoxView BackgroundColor="#00A651"
+                     CornerRadius="8"
+                     Margin="4,4,0,0"
+                     VerticalOptions="Fill"
+                     HorizontalOptions="Fill"/>
+                                <Button x:Name="btnImprimir"
+                    Text="IMPRIMIR"
+                    FontSize="14"
+                    FontAttributes="Bold"
+                    CharacterSpacing="1.5"
+                    BackgroundColor="#1B2A4A"
+                    TextColor="White"
+                    CornerRadius="8"
+                    HeightRequest="52"
+                    Margin="0,0,4,4"
+                    Clicked="btnImprimir_Clicked"/>
+                            </Grid>
+                </VerticalStackLayout>
+
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
